@@ -1,7 +1,7 @@
 author: Jay Miller
 id: getting-started-with-snowflake-on-fly-sprites
 language: en
-summary: Create a persistent Fly.io Sprite, connect it to Snowflake with Python, build and query a demo table, and save the environment with a checkpoint.
+summary: Create a persistent Fly.io Sprite, connect it to Snowflake with Python, build and query a demo table, and save your work with a checkpoint.
 categories: snowflake-site:taxonomy/solution-center/certification/quickstart, snowflake-site:taxonomy/product/data-engineering, snowflake-site:taxonomy/snowflake-feature/connectors
 environments: web
 status: Published
@@ -12,9 +12,9 @@ open in snowflake: https://app.snowflake.com
 
 ## Overview
 
-Fly.io Sprites are persistent, hardware-isolated Linux environments for developers and agents. You can install packages, create files, and run code in a Sprite, then return later to find the filesystem exactly as you left it.
+Sprites are agents for computers. Your Sprite keeps its filesystem between sessions, so you can install packages, create files, and run code, then return later to find everything as you left it.
 
-In this guide, you will create a Sprite, install the Snowflake Connector for Python, and run a small data application. The application creates a table in Snowflake, inserts sample rows, runs an aggregate query, and writes the results to a JSON file. You will then checkpoint the Sprite so its working environment is saved.
+In this guide, you will create a Sprite, install the Snowflake Connector for Python, and run a small data application. The application creates a table in Snowflake, inserts sample rows, runs an aggregate query, and writes the results to a JSON file. You will then checkpoint the Sprite so its filesystem is saved.
 
 Duration: 20
 
@@ -46,7 +46,7 @@ This guide uses username and password authentication to keep the example short. 
 - A persistent Fly.io Sprite named `snowflake-demo`
 - A Snowflake table named `SPRITES_DEMO.APP.FRUIT_SALES`
 - A Python script that loads the table and writes `fruit_sales_summary.json`
-- A Sprite checkpoint containing the installed environment and demo output
+- A Sprite checkpoint containing the Python packages, demo script, and query output
 
 ## Create a Sprite
 
@@ -297,7 +297,7 @@ Do not run these statements if you used existing resources that you want to keep
 
 ## Conclusion & Resources
 
-You connected a persistent Fly.io Sprite to Snowflake, created and queried a table with Python, and saved the working environment with a checkpoint. The same pattern can support data scripts, agent tools, and other workloads that benefit from a persistent Linux environment.
+You connected a persistent Fly.io Sprite to Snowflake, created and queried a table with Python, and saved the working state with a checkpoint. The same pattern can support data scripts, agent tools, and other workloads that benefit from a persistent computer.
 
 Keep Snowflake credentials out of source code, HTTP responses, and publicly accessible services. Sprite URLs are private by default; use key-pair authentication or a secret manager for production workloads.
 
